@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | John Luke</title>
+
+    <style>
+        /* ---------- Global Styles ---------- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f4f6f8;
+            color: #333;
+            line-height: 1.7;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        /* ---------- Header ---------- */
+        header {
+            background: linear-gradient(135deg, #0a3d62, #1e90ff);
+            color: white;
+            padding: 20px 10%;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.6rem;
+            font-weight: bold;
+        }
+
+        .nav-links a {
+            margin-left: 25px;
+            font-size: 1rem;
+            transition: opacity 0.3s ease;
+        }
+
+        .nav-links a:hover {
+            opacity: 0.7;
+        }
+
+        /* ---------- Page Title ---------- */
+        .page-title {
+            text-align: center;
+            padding: 70px 20px 30px;
+        }
+
+        .page-title h1 {
+            font-size: 2.6rem;
+            color: #0a3d62;
+        }
+
+        .page-title p {
+            max-width: 700px;
+            margin: 15px auto;
+            color: #555;
+            font-size: 1.1rem;
+        }
+
+        /* ---------- Contact Section ---------- */
+        .contact-container {
+            max-width: 900px;
+            margin: 40px auto 80px;
+            padding: 0 20px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .contact-card {
+            background: white;
+            padding: 40px 30px;
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+            text-align: center;
+        }
+
+        .contact-card h3 {
+            margin-bottom: 15px;
+            color: #1e90ff;
+        }
+
+        .contact-card p {
+            font-size: 1.05rem;
+            color: #555;
+        }
+
+        .contact-card a {
+            display: inline-block;
+            margin-top: 10px;
+            font-weight: bold;
+            color: #0a3d62;
+        }
+
+        /* ---------- Footer ---------- */
+        footer {
+            background-color: #0a3d62;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        footer p {
+            font-size: 0.9rem;
+        }
+
+        /* ---------- Responsive ---------- */
+        @media (max-width: 768px) {
+            header {
+                padding: 20px;
+            }
+
+            .page-title h1 {
+                font-size: 2.1rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="navbar">
+            <div class="logo">John Luke Mbewe</div>
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="services.html">Services</a>
+                <a href="contact.html" class="active">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Title -->
+    <section class="page-title">
+        <h1>Contact Me</h1>
+        <p>
+            Feel free to reach out for collaboration, advocacy work,
+            or any general enquiries.
+        </p>
+    </section>
+
+    <!-- Contact Details -->
+    <section class="contact-container">
+
+        <div class="contact-card">
+            <h3>Phone</h3>
+            <p>
+                <a href="tel:+260972926588">+260 972 926 588</a>
+            </p>
+        </div>
+
+        <div class="contact-card">
+            <h3>Email</h3>
+            <p>
+                <a href="mailto:Johnlukembewe@gmail.com">
+                    Johnlukembewe@gmail.com
+                </a>
+            </p>
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 John Luke. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

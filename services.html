@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services | John Luke</title>
+
+    <style>
+        /* ---------- Global Styles ---------- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f4f6f8;
+            color: #333;
+            line-height: 1.7;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        /* ---------- Header ---------- */
+        header {
+            background: linear-gradient(135deg, #0a3d62, #1e90ff);
+            color: white;
+            padding: 20px 10%;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.6rem;
+            font-weight: bold;
+        }
+
+        .nav-links a {
+            margin-left: 25px;
+            font-size: 1rem;
+            transition: opacity 0.3s ease;
+        }
+
+        .nav-links a:hover {
+            opacity: 0.7;
+        }
+
+        /* ---------- Page Title ---------- */
+        .page-title {
+            text-align: center;
+            padding: 70px 20px 30px;
+        }
+
+        .page-title h1 {
+            font-size: 2.6rem;
+            color: #0a3d62;
+        }
+
+        .page-title p {
+            max-width: 700px;
+            margin: 15px auto;
+            color: #555;
+            font-size: 1.1rem;
+        }
+
+        /* ---------- Services Section ---------- */
+        .services-container {
+            max-width: 1100px;
+            margin: 40px auto 80px;
+            padding: 0 20px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .service-card {
+            background: white;
+            padding: 35px 30px;
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 25px rgba(0,0,0,0.12);
+        }
+
+        .service-card h3 {
+            margin-bottom: 15px;
+            color: #1e90ff;
+        }
+
+        .service-card p {
+            color: #555;
+            font-size: 1rem;
+        }
+
+        /* ---------- Footer ---------- */
+        footer {
+            background-color: #0a3d62;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        footer p {
+            font-size: 0.9rem;
+        }
+
+        /* ---------- Responsive ---------- */
+        @media (max-width: 768px) {
+            header {
+                padding: 20px;
+            }
+
+            .page-title h1 {
+                font-size: 2.1rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="navbar">
+            <div class="logo">John Luke Mbewe</div>
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="services.html"class="active">Services</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Title -->
+    <section class="page-title">
+        <h1>My Services</h1>
+        <p>
+            I offer people-focused services aimed at leadership development,
+            mental health advocacy, and community empowerment.
+        </p>
+    </section>
+
+    <!-- Services -->
+    <section class="services-container">
+
+        <div class="service-card">
+            <h3>Leadership & Advocacy</h3>
+            <p>
+                Providing strategic leadership initiatives that promote
+                accountability, transparency, and positive social change.
+            </p>
+        </div>
+
+        <div class="service-card">
+            <h3>Mental Health Awareness</h3>
+            <p>
+                Community-based advocacy and awareness programmes focused on
+                mental wellbeing, resilience, and emotional intelligence.
+            </p>
+        </div>
+
+        <div class="service-card">
+            <h3>Youth Empowerment</h3>
+            <p>
+                Mentorship and engagement initiatives designed to equip young
+                people with confidence, skills, and purpose.
+            </p>
+        </div>
+
+        <div class="service-card">
+            <h3>Community Engagement</h3>
+            <p>
+                Facilitating dialogue, collaboration, and participation to
+                strengthen trust between leaders and communities.
+            </p>
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 John Luke. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

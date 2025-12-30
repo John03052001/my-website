@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | John Luke</title>
+
+    <style>
+        /* ---------- Global Styles ---------- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f4f6f8;
+            color: #333;
+            line-height: 1.7;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        /* ---------- Header ---------- */
+        header {
+            background: linear-gradient(135deg, #0a3d62, #1e90ff);
+            color: white;
+            padding: 20px 10%;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.6rem;
+            font-weight: bold;
+        }
+
+        .nav-links a {
+            margin-left: 25px;
+            font-size: 1rem;
+            transition: opacity 0.3s ease;
+        }
+
+        .nav-links a:hover {
+            opacity: 0.7;
+        }
+
+        /* ---------- Page Content ---------- */
+        .about-container {
+            max-width: 900px;
+            margin: 80px auto;
+            background: white;
+            padding: 50px;
+            border-radius: 10px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+        }
+
+        .about-container h1 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            color: #0a3d62;
+        }
+
+        .about-container h2 {
+            margin-top: 35px;
+            margin-bottom: 10px;
+            color: #1e90ff;
+        }
+
+        .about-container p {
+            font-size: 1.05rem;
+            margin-bottom: 15px;
+            color: #555;
+        }
+
+        /* ---------- Footer ---------- */
+        footer {
+            background-color: #0a3d62;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 60px;
+        }
+
+        footer p {
+            font-size: 0.9rem;
+        }
+
+        /* ---------- Responsive ---------- */
+        @media (max-width: 768px) {
+            header {
+                padding: 20px;
+            }
+
+            .about-container {
+                margin: 40px 15px;
+                padding: 30px;
+            }
+
+            .about-container h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="navbar">
+            <div class="logo">John Luke Mbewe</div>
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="about.html"class="active">About</a>
+                <a href="services.html">Services</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- About Content -->
+    <main class="about-container">
+        <h1>About Me</h1>
+        <p>
+            My name is John Luke Mbewe. I am driven by leadership, innovation,
+            and a strong commitment to building solutions that improve lives
+            and strengthen communities.
+        </p>
+
+        <h2>My Vision</h2>
+        <p>
+            To create platforms that empower people, promote mental health
+            awareness, and encourage responsible leadership grounded in
+            integrity and service.
+        </p>
+
+        <h2>What I Stand For</h2>
+        <p>
+            I believe in transparency, inclusiveness, and long-term impact.
+            True progress comes from listening, collaboration, and decisive
+            action guided by evidence and empathy.
+        </p>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 John Luke. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
